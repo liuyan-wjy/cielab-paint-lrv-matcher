@@ -90,9 +90,7 @@ export const SAMPLE_ARCHITECTURAL_SWATCHES = [
   { brand: "Benjamin Moore", code: "OC-17", name: "White Dove", hex: "#F0EFE9", lrv: 83 },
   { brand: "Benjamin Moore", code: "HC-172", name: "Revere Pewter", hex: "#CBC6B8", lrv: 55 },
   { brand: "Benjamin Moore", code: "HC-154", name: "Hale Navy", hex: "#434C56", lrv: 8 },
-  { brand: "Behr", code: "N520-2", name: "Swiss Coffee", hex: "#EFECE2", lrv: 84 },
-  { brand: "Behr", code: "PPU18-06", name: "Blank Canvas", hex: "#EFECE3", lrv: 84 },
-  { brand: "Behr", code: "S410-4", name: "Back to Nature", hex: "#9E9E84", lrv: 34 },
+  { brand: "Behr", code: "12", name: "Swiss Coffee", hex: "#F1EDE0", lrv: 84 },
 ];
 
 export function matchNearestSwatches(hex, swatches = SAMPLE_ARCHITECTURAL_SWATCHES, limit = 3) {
