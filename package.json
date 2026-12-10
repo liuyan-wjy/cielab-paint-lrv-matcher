@@ -1,0 +1,20 @@
+{
+  "name": "cielab-paint-lrv-matcher",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency CIELAB D65 / CIEDE2000 paint color matcher & Light Reflectance Value (LRV) calculator for architectural swatches.",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "cielab",
+    "ciede2000",
+    "lrv",
+    "paint",
+    "color-science",
+    "interior-design"
+  ],
+  "license": "MIT",
+  "homepage": "https://airoomvisualizer.com/paint-color-matcher"
+}
